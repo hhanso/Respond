@@ -312,3 +312,15 @@ __pycache__/
 *.btm.cs
 *.odx.cs
 *.xsd.cs
+
+# .NET
+**/bin/
+**/obj/
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# Dev container junk
+.devcontainer/.cache

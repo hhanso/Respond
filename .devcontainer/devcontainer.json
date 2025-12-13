@@ -1,0 +1,28 @@
+{
+  "name": "respond-dev",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-dotnettools.csharp",
+        "ms-azuretools.vscode-docker",
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode"
+      ]
+    }
+  },
+
+  "forwardPorts": [5173, 7220, 5167],
+  "portsAttributes": {
+    "5173": { "label": "Vite (http)", "onAutoForward": "openBrowser" },
+    "7220": { "label": "API (https)" },
+    "5167": { "label": "API (http)" }
+  },
+
+  "postCreateCommand": "bash -lc \"cd respond-client && npm ci || npm install\"",
+  "remoteUser": "vscode"
+}
