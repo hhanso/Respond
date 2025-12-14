@@ -20,3 +20,5 @@ WEB_PID=$!
 
 trap "kill $API_PID $WEB_PID" SIGINT SIGTERM
 wait
+
+# chmod +x .devcontainer/start.sh
